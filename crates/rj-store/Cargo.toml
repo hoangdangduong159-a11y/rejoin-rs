@@ -1,0 +1,25 @@
+# path: crates/rj-store/Cargo.toml
+# context: TOML / rj-store / Rust 2021 / AArch64 Android / Rejoin RS v5.0
+
+[package]
+name = "rj-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = []
+bundled-sqlite = ["rusqlite/bundled"]
+
+[dependencies]
+chrono.workspace = true
+hex.workspace = true
+regex.workspace = true
+rj-platform = { path = "../rj-platform" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
