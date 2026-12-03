@@ -1,0 +1,10 @@
+{
+  "name": "default",
+  "rotate_on": [
+    "status:done -> rotate",
+    "kicked -> rejoin"
+  ],
+  "rules": [],
+  "max_rejoins_before_rotate": 8,
+  "heartbeat_timeout_seconds": 90
+}

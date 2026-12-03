@@ -1,0 +1,13 @@
+{
+  "name": "blox_fruits",
+  "rotate_on": [
+    "status:done -> rotate",
+    "kicked -> rejoin"
+  ],
+  "rules": [
+    "stat:level>=2550 -> rotate",
+    "elapsed_account:12h -> rotate"
+  ],
+  "max_rejoins_before_rotate": 6,
+  "heartbeat_timeout_seconds": 90
+}
