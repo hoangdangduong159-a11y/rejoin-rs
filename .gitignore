@@ -1,0 +1,30 @@
+# path: .gitignore
+# context: Git ignore / Rejoin RS v5.0 / Android Termux workspace
+
+/target
+**/*.rs.bk
+*.pdb
+
+# Runtime state, logs, and sensitive local files
+.tmp/
+logs/
+switched/
+shared/
+cookies.txt
+cookies_inbox.txt
+done.txt
+dead.txt
+state.json
+config.json
+usernames.json
+*.db
+*.db-wal
+*.db-shm
+*.sock
+*.lock
+!Cargo.lock
+.env
+.env.*
+*token*
+*.pem
+*.key
